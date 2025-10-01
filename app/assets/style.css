@@ -1,0 +1,47 @@
+@config "../../tailwind.config.js";
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+a, button{
+  transition: all .3s ease;
+}
+input[type="date"]::-webkit-inner-spin-button,
+input[type="date"]::-webkit-calendar-picker-indicator {
+    display: none;
+    -webkit-appearance: none;
+}
+
+
+
+.fade-move-enter-from {
+  transform: translateY(10px);
+  opacity: 0;
+  visibility: hidden;
+}
+
+.fade-move-enter-active {
+  transition: opacity 0.15s ease, transform 0.25s ease;
+}
+
+.fade-move-enter-to {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.fade-move-leave-from {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.fade-move-leave-active {
+  transition: 0.15s ease;
+}
+
+.fade-move-leave-to {
+  transform: translateY(10px);
+  opacity: 0;
+  visibility: hidden;
+}
